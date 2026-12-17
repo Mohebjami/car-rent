@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roadora — The smarter way to rent a car. Discover, book, and hit the road in minutes with a premium car rental marketplace built for drivers and owners.">
+  <meta name="theme-color" content="#2456f5">
+  <title>Roadora — Drive Your Way</title>
+  <link rel="icon" type="image/png" href="assets/roadora.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background layers -->
+  <div class="ambient ambient--a"></div>
+  <div class="ambient ambient--b"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#home" aria-label="Roadora home">
+      <img src="assets/roadora.png" alt="" class="nav__logo" width="38" height="38">
+      <span class="nav__name">Roadora</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__menu" id="navMenu">
+      <a class="nav__link" href="#features">Features</a>
+      <a class="nav__link" href="#experience">Experience</a>
+      <a class="nav__link" href="#how">How it works</a>
+      <a class="nav__link" href="#owners">For owners</a>
+      <a class="nav__btn" href="#download">Get the app</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grid"></div>
+      <div class="hero__orb hero__orb--1" data-parallax="0.12"></div>
+      <div class="hero__orb hero__orb--2" data-parallax="-0.08"></div>
+      <div class="hero__ring hero__ring--1" data-parallax="0.06"></div>
+      <div class="hero__ring hero__ring--2" data-parallax="-0.1"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow">
+          <span class="eyebrow__dot"></span>
+          The premium car rental marketplace
+        </p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Drive the car</span>
+          <span class="hero__title-line hero__title-line--accent">you actually want.</span>
+        </h1>
+        <p class="hero__lead">
+          Roadora connects you with the perfect ride in minutes. Browse trusted vehicles, book with confidence, and hit the road — all from one beautiful app.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#download">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5z" fill="currentColor"/><path d="M5 18h14v2H5z" fill="currentColor"/></svg>
+            <span>Download the app</span>
+          </a>
+          <a class="btn btn--ghost" href="#experience">
+            <span>See how it works</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__avatars" aria-hidden="true">
+            <span class="avatar" style="--av:#4f7df7">A</span>
+            <span class="avatar" style="--av:#1ecf8f">S</span>
+            <span class="avatar" style="--av:#f59e4f">M</span>
+            <span class="avatar" style="--av:#8b6cf6">R</span>
+          </div>
+          <p class="hero__trust-text">Trusted by drivers &amp; owners <strong>everywhere</strong></p>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__scene" id="heroScene">
+          <div class="hero__car-stage">
+            <div class="hero__car-glow" data-parallax="0.06"></div>
+            <div class="hero__car-platform" data-parallax="0.02"></div>
+            <div class="hero__car-float">
+              <img src="assets/hero-car.png" alt="Blue BMW luxury car available on Roadora" class="hero__car" id="heroCar" width="1822" height="776" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="hero__glass hero__glass--card" data-parallax="-0.05">
+            <div class="glass-card">
+              <div class="glass-card__top">
+                <span class="glass-card__badge"><span class="dot dot--live"></span>Available now</span>
+                <span class="glass-card__price">$89<span>/day</span></span>
+              </div>
+              <p class="glass-card__name">Premium BMW</p>
+              <p class="glass-card__meta">Automatic · 5 seats · GPS</p>
+              <div class="glass-card__row">
+                <div class="glass-card__rating">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b34f"><path d="M12 3.8l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 18.7l-5.8 3 1.1-6.5L2.6 10.6l6.5-.9L12 3.8z"/></svg>
+                  <span>4.9</span>
+                  <span class="glass-card__muted">(128 trips)</span>
+                </div>
+                <span class="glass-card__book">Book</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__glass hero__glass--pill" data-parallax="0.05">
+            <div class="float-pill">
+              <span class="float-pill__icon float-pill__icon--green">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Booking confirmed</span>
+            </div>
+          </div>
+          <div class="hero__glass hero__glass--stat" data-parallax="0.03">
+            <div class="float-pill float-pill--stat">
+              <span class="float-pill__big">2 min</span>
+              <span class="float-pill__small">to book a ride</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#features" aria-label="Scroll to features">
+      <span>Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </a>
+  </section>
+  <!-- Stats ribbon -->
+  <div class="ribbon reveal">
+    <div class="ribbon__inner">
+      <div class="ribbon__item">
+        <span class="ribbon__value">Wide</span>
+        <span class="ribbon__label">Selection of vehicles</span>
+      </div>
+      <div class="ribbon__sep" aria-hidden="true"></div>
+      <div class="ribbon__item">
+        <span class="ribbon__value">Secure</span>
+        <span class="ribbon__label">Payments &amp; bookings</span>
+      </div>
+      <div class="ribbon__sep" aria-hidden="true"></div>
+      <div class="ribbon__item">
+        <span class="ribbon__value">24/7</span>
+        <span class="ribbon__label">Support when you need it</span>
+      </div>
+      <div class="ribbon__sep" aria-hidden="true"></div>
+      <div class="ribbon__item">
+        <span class="ribbon__value">2 min</span>
+        <span class="ribbon__label">Average booking time</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section class="section section--features" id="features">
+    <div class="section__head reveal">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>Why Roadora</p>
+      <h2 class="section__title">Everything you need.<br><span class="text-muted">Nothing you don't.</span></h2>
+      <p class="section__lead">A rental experience built around speed, trust, and a little bit of joy.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature-card reveal">
+        <div class="feature-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="feature-card__title">Find the perfect ride</h3>
+        <p class="feature-card__text">Smart search and filters help you discover the exact car you want, right where you need it.</p>
+        <span class="feature-card__glow" aria-hidden="true"></span>
+      </article>
+
+      <article class="feature-card reveal">
+        <div class="feature-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M13 3L4 14h7l-1 7 9-11h-7l1-7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="feature-card__title">Book in minutes</h3>
+        <p class="feature-card__text">A smooth, no-fuss booking flow that gets you from browsing to confirmed in just a few taps.</p>
+        <span class="feature-card__glow" aria-hidden="true"></span>
+      </article>
+
+      <article class="feature-card reveal">
+        <div class="feature-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="feature-card__title">Safe &amp; trusted</h3>
+        <p class="feature-card__text">Verified listings, clear details, and secure payments so you can book with total peace of mind.</p>
+        <span class="feature-card__glow" aria-hidden="true"></span>
+      </article>
+
+      <article class="feature-card reveal">
+        <div class="feature-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-7-10.2a4.2 4.2 0 017-2.6 4.2 4.2 0 017 2.6C19 16.6 12 21 12 21z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="feature-card__title">Save your favorites</h3>
+        <p class="feature-card__text">Keep a shortlist of cars you love and come back to them whenever you're ready to roll.</p>
+        <span class="feature-card__glow" aria-hidden="true"></span>
+      </article>
+
+      <article class="feature-card reveal">
+        <div class="feature-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M7 7h10v7a5 5 0 01-10 0V7z" stroke="currentColor" stroke-width="1.8"/><path d="M9 4h6M8 21h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="feature-card__title">For drivers &amp; owners</h3>
+        <p class="feature-card__text">Whether you're renting or listing your own car, Roadora gives you the tools to do it effortlessly.</p>
+        <span class="feature-card__glow" aria-hidden="true"></span>
+      </article>
+
+      <article class="feature-card reveal">
+        <div class="feature-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="feature-card__title">Real-time support</h3>
+        <p class="feature-card__text">Questions on the road? Get help fast with built-in messaging and responsive support.</p>
+        <span class="feature-card__glow" aria-hidden="true"></span>
+      </article>
+    </div>
+  </section>
+  <!-- Experience / App showcase -->
+  <section class="section section--showcase" id="experience">
+    <div class="showcase">
+      <div class="showcase__visual reveal">
+        <div class="showcase__stage">
+          <div class="showcase__glow showcase__glow--a" data-parallax="0.06"></div>
+          <div class="showcase__glow showcase__glow--b" data-parallax="-0.05"></div>
+          <div class="showcase__ring" data-parallax="0.04"></div>
+          <div class="device" id="deviceTilt">
+            <div class="device__frame">
+              <img src="assets/app-screen.png" alt="Roadora app home screen showing car search and featured vehicles" class="device__shot" width="1206" height="2622" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="showcase__float showcase__float--a" data-parallax="-0.07">
+            <div class="float-pill">
+              <span class="float-pill__icon float-pill__icon--blue">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 3v6l4 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <span>Pick up anytime</span>
+            </div>
+          </div>
+          <div class="showcase__float showcase__float--b" data-parallax="0.08">
+            <div class="float-pill">
+              <span class="float-pill__icon float-pill__icon--green">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Verified owners</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase__copy reveal">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>The experience</p>
+        <h2 class="section__title">A rental app that<br><span class="text-accent">feels effortless.</span></h2>
+        <p class="section__lead">We obsessed over every detail so you don't have to. From discovery to drop-off, Roadora makes renting feel natural.</p>
+        <ul class="checklist">
+          <li class="checklist__item">
+            <span class="checklist__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><strong>Beautiful, simple interface</strong><span>Designed to be clear and calming, not cluttered.</span></div>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><strong>Transparent pricing</strong><span>Know exactly what you pay before you confirm.</span></div>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><strong>Real listings, real photos</strong><span>What you see is what you pick up. No surprises.</span></div>
+          </li>
+        </ul>
+        <a class="btn btn--primary" href="#download">Get started free</a>
+      </div>
+    </div>
+  </section>
+  <!-- How it works -->
+  <section class="section section--how" id="how">
+    <div class="section__head reveal">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>How it works</p>
+      <h2 class="section__title">From search to street<br><span class="text-muted">in three easy steps.</span></h2>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <div class="step__num">01</div>
+        <div class="step__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="step__title">Discover</h3>
+        <p class="step__text">Browse a curated selection of vehicles near you. Filter by type, price, and features to find your match.</p>
+      </article>
+      <div class="step__connector" aria-hidden="true">
+        <svg viewBox="0 0 200 24" preserveAspectRatio="none"><path d="M0 12 C 40 0, 60 24, 100 12 S 160 0, 200 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 6"/></svg>
+      </div>
+      <article class="step reveal">
+        <div class="step__num">02</div>
+        <div class="step__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4M16 3v4M3 10h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="step__title">Book</h3>
+        <p class="step__text">Pick your dates, confirm the details, and lock it in. Your booking is confirmed instantly.</p>
+      </article>
+      <div class="step__connector" aria-hidden="true">
+        <svg viewBox="0 0 200 24" preserveAspectRatio="none"><path d="M0 12 C 40 0, 60 24, 100 12 S 160 0, 200 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 6"/></svg>
+      </div>
+      <article class="step reveal">
+        <div class="step__num">03</div>
+        <div class="step__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M14 16H3l2-5.5A3 3 0 017.8 8.5h5.4a3 3 0 012.6 1.5l1.7 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="7.5" cy="16" r="2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="16" r="2" stroke="currentColor" stroke-width="1.6"/><path d="M14 13h4l2 1.5V16h-2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="step__title">Drive</h3>
+        <p class="step__text">Pick up the keys and go. Enjoy the ride with support and peace of mind every mile of the way.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Owners -->
+  <section class="section section--owners" id="owners">
+    <div class="owners">
+      <div class="owners__copy reveal">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>For car owners</p>
+        <h2 class="section__title">Your car can<br><span class="text-accent">earn for you.</span></h2>
+        <p class="section__lead">List your vehicle on Roadora and turn idle time into income. You're in control — set your price, your availability, and your rules.</p>
+        <div class="owners__perks">
+          <div class="perk">
+            <span class="perk__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <div><strong>Easy listing</strong><span>Add your car in minutes with photos and details.</span></div>
+          </div>
+          <div class="perk">
+            <span class="perk__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M3 12h18M3 17h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <div><strong>Smart dashboard</strong><span>Track bookings, earnings, and messages in one place.</span></div>
+          </div>
+          <div class="perk">
+            <span class="perk__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </span>
+            <div><strong>You stay in control</strong><span>Approve requests and manage your car on your terms.</span></div>
+          </div>
+        </div>
+        <a class="btn btn--primary" href="#download">List your car</a>
+      </div>
+      <div class="owners__visual reveal">
+        <div class="owner-card">
+          <div class="owner-card__glow" data-parallax="0.05"></div>
+          <div class="owner-card__panel">
+            <div class="owner-card__head">
+              <div>
+                <p class="owner-card__eyebrow">Owner dashboard</p>
+                <p class="owner-card__title">Your earnings</p>
+              </div>
+              <span class="owner-card__badge">+24%</span>
+            </div>
+            <p class="owner-card__amount">$2,480 <span>this month</span></p>
+            <div class="owner-card__chart" aria-hidden="true">
+              <div class="bar" style="--h:38%"><span>Mon</span></div>
+              <div class="bar" style="--h:56%"><span>Tue</span></div>
+              <div class="bar" style="--h:44%"><span>Wed</span></div>
+              <div class="bar" style="--h:72%"><span>Thu</span></div>
+              <div class="bar" style="--h:60%"><span>Fri</span></div>
+              <div class="bar bar--hi" style="--h:88%"><span>Sat</span></div>
+              <div class="bar" style="--h:52%"><span>Sun</span></div>
+            </div>
+            <div class="owner-card__list">
+              <div class="owner-row">
+                <span class="owner-row__dot owner-row__dot--blue"></span>
+                <span class="owner-row__name">BMW X5</span>
+                <span class="owner-row__status">Rented</span>
+                <span class="owner-row__val">$120</span>
+              </div>
+              <div class="owner-row">
+                <span class="owner-row__dot owner-row__dot--green"></span>
+                <span class="owner-row__name">Tesla Model 3</span>
+                <span class="owner-row__status owner-row__status--green">Available</span>
+                <span class="owner-row__val">$95</span>
+              </div>
+            </div>
+          </div>
+          <div class="owner-card__float" data-parallax="-0.06">
+            <div class="float-pill">
+              <span class="float-pill__icon float-pill__icon--green">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Payout received</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- CTA / Download -->
+  <section class="section section--cta" id="download">
+    <div class="cta reveal">
+      <div class="cta__bg" aria-hidden="true">
+        <div class="cta__orb cta__orb--1" data-parallax="0.05"></div>
+        <div class="cta__orb cta__orb--2" data-parallax="-0.06"></div>
+        <div class="cta__grid"></div>
+      </div>
+      <div class="cta__inner">
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Ready when you are</p>
+        <h2 class="cta__title">Your next ride is<br>a tap away.</h2>
+        <p class="cta__lead">Download Roadora and experience car rental the way it should be — simple, fast, and built around you.</p>
+        <div class="cta__actions">
+          <a class="store-btn" href="#download" aria-label="App Store (coming soon)">
+            <svg class="store-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C3.31 15.8 3.95 8.79 8.86 8.53c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.34 4.86zM12.03 8.3c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            <span class="store-btn__text"><small>Coming soon on</small><strong>App Store</strong></span>
+          </a>
+          <a class="store-btn" href="#download" aria-label="Google Play (coming soon)">
+            <svg class="store-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.5 2.69c-.2.23-.31.58-.31 1.04v16.54c0 .46.11.81.31 1.04l.05.05L12.82 12v-.12L3.55 2.64l-.05.05z"/><path d="M15.93 15.11L12.82 12v-.12l3.11-3.11.07.04 3.69 2.1c1.05.6 1.05 1.57 0 2.17l-3.69 2.1-.07.03z" opacity=".85"/><path d="M16 15.07L12.82 11.94 3.5 21.31c.35.37.92.41 1.57.04L16 15.07z" opacity=".7"/><path d="M3.5 2.69l9.32 9.25L16 8.81 5.07 2.65c-.65-.37-1.22-.32-1.57.04z" opacity=".7"/></svg>
+            <span class="store-btn__text"><small>Coming soon on</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+        <p class="cta__note">Free to download. Available on iOS &amp; Android.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo-row">
+          <img src="assets/roadora.png" alt="" class="footer__logo" width="36" height="36">
+          <span class="footer__name">Roadora</span>
+        </div>
+        <p class="footer__tag">The smarter way to rent a car.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <p class="footer__head">Product</p>
+          <a href="#features">Features</a>
+          <a href="#experience">Experience</a>
+          <a href="#how">How it works</a>
+          <a href="#owners">For owners</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__head">Get the app</p>
+          <a href="#download">iOS</a>
+          <a href="#download">Android</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__head">Company</p>
+          <a href="mailto:hello@roadora.com">hello@roadora.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Roadora. All rights reserved.</p>
+      <p class="footer__made">Made for the road ahead.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
